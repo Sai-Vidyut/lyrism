@@ -5,9 +5,9 @@
 <p align="center"><b>Your music has another side.</b><br>
 An app that turns the cover of the song you're playing into a 3D scene that moves with the beat.</p>
 
-<p align="center"><a href="https://lyrism.saividyut.workers.dev"><img src="media/demo.webp" width="720" alt="Paintings standing up in 3D on dark water, bursting into blocks and spelling words"></a></p>
+<p align="center"><a href="https://lyrism.buildwsai.online"><img src="media/demo.webp" width="720" alt="Paintings standing up in 3D on dark water, bursting into blocks and spelling words"></a></p>
 
-<p align="center"><a href="https://lyrism.saividyut.workers.dev"><b>Join the waitlist</b></a> or <a href="media/lyrism-film.mp4"><b>watch the full film</b></a></p>
+<p align="center"><a href="https://lyrism.buildwsai.online"><b>Join the waitlist</b></a> or <a href="media/lyrism-film.mp4"><b>watch the full film</b></a></p>
 
 ## What it does
 
@@ -19,7 +19,7 @@ An app that turns the cover of the song you're playing into a 3D scene that move
 
 ## When
 
-Coming soon for Macs with an Apple chip, on macOS 14.2 or later, and for Windows. [Join the waitlist](https://lyrism.saividyut.workers.dev) to hear when it's out.
+Coming soon for Macs with an Apple chip, on macOS 14.2 or later, and for Windows. [Join the waitlist](https://lyrism.buildwsai.online) to hear when it's out.
 
 ## Is it open source?
 
