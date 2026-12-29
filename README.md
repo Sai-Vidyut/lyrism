@@ -5,7 +5,7 @@
 <p align="center"><b>Your music has another side.</b><br>
 A Mac app that turns the cover of the song you're playing into a 3D scene that moves with the beat.</p>
 
-<p align="center"><a href="https://lyrism.vercel.app"><img src="media/demo.webp" width="800" alt="Paintings standing up in 3D on dark water, bursting into blocks and spelling words"></a></p>
+<p align="center"><a href="https://lyrism.vercel.app"><img src="media/demo.webp" width="720" alt="Paintings standing up in 3D on dark water, bursting into blocks and spelling words"></a></p>
 
 <p align="center"><a href="https://lyrism.vercel.app"><b>See the website</b></a> or <a href="media/lyrism-film.mp4"><b>watch the full film</b></a></p>
 
